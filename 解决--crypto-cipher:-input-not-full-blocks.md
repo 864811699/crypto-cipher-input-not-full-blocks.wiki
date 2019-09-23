@@ -1,0 +1,1 @@
+base64.StdEncoding.DecodeString(strings.Replace(str, " ", "", -1)) 先去空格再base64解码,然后解密
